@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.1 (planned patch)
+## 1.1.1 (patch)
 
 Migration required: no project-contract or structural migration. Adopting repositories update the complete pinned `.guide/system/` snapshot and matching `.guide-profile.json` metadata together through the direct guide-update workflow. Existing milestones and ledgers remain valid.
 
@@ -8,15 +8,20 @@ Migration required: no project-contract or structural migration. Adopting reposi
 
 - Prefer actionable objectives and concise reasons; consolidate recurring process-economy disclaimers while retaining concrete authority boundaries, mandatory readiness and verification requirements, and decision-boundary reminders.
 - Add short illustrative preflight, amendment and planner-feedback examples; preserve the distinction between historical and effective obligations and strengthen their visibility in the self-contained execution/review instructions.
-- Put the definition of readiness at the start of the planning prompt and retain the closing self-review. Preserve independent implementation handoffs and all 1.1.0 methodology; no new gates, requirements or evaluation infrastructure.
+- Put the definition of readiness at the start of the planning prompt and retain the closing self-review. Preserve independent implementation handoffs and all 1.1.0 methodology; add no new gates or evaluation infrastructure.
+
+### Changed — methodological economy and review scope
+
+- Adds a *Methodological economy* section to `meta/META-GUIDE.md`, referenced by the milestone execution and validation models, and a rule that validation infrastructure is added only where a concrete benefit justifies its cost.
+- A review may expand an existing contract only for a newly demonstrated material risk or an explicitly requested product change; otherwise corrections stay within the existing contract.
+- Special planning prompts apply the same substantive-milestone ledger and proportionate validation rules as normal planning.
+- Amendments are recorded in the existing milestone and ledger; no separate amendment artifact type exists.
 
 ### Clarified — planner feedback covers over-specification
 
 - A `PLAN` entry in the planner feedback log may also record material over-specification that demonstrably cost effort or quality, so the log does not only ever argue for more planning rules.
 
 Editorial changes are hypotheses about instruction effectiveness, not empirically demonstrated improvements.
-
-Release order: merge the 1.1.0 change first and tag `v1.1.0` on its merge commit, then merge this patch and tag `v1.1.1` on its merge commit.
 
 ---
 
