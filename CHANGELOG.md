@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0 (planned minor)
+## 1.1.0 (minor)
 
 Migration required: conditional. Every adopting repository updates its pinned snapshot and metadata. Active milestones need review only if their readiness is in doubt under the new rules; completed milestones are not touched.
 
@@ -50,7 +50,7 @@ Why minor, not patch: this release changes when a milestone counts as `ready`, a
 
 ### Migration
 
-See `migrations/guide-system-v1.0.0-to-v1.1.0.md`. The `v1.1.0` tag is created after merge, not on the planning branch.
+See `migrations/guide-system-v1.0.0-to-v1.1.0.md`.
 
 ---
 
