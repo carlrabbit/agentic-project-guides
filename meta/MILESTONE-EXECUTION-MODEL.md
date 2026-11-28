@@ -155,7 +155,7 @@ Example: a regression in delivered transformation support reopens AC-03 directly
 
 ### Retrospective planner feedback
 
-When later evidence shows a material omission in a ready milestone (**PLAN**) or an avoidable miss or overreach in an earlier implementation review (**REVIEW**), append one line to the target repository's plain-text planner feedback log. The default path is `docs/agent-feedback/planner.log`; a project may set a different path in `docs/PROJECT-GUIDANCE.md`. Create the file with its first entry. Use one line per miss:
+When later evidence shows a material omission or material over-specification in a ready milestone (**PLAN**) or an avoidable miss or overreach in an earlier implementation review (**REVIEW**), append one line to the target repository's plain-text planner feedback log. The default path is `docs/agent-feedback/planner.log`; a project may set a different path in `docs/PROJECT-GUIDANCE.md`. Create the file with its first entry. Use one line per miss:
 
 ```text
 YYYY-MM-DD | <milestone-or-PR> | <PLAN-or-REVIEW> | <specific observable miss> | <evidence reference>
@@ -164,7 +164,10 @@ YYYY-MM-DD | <milestone-or-PR> | <PLAN-or-REVIEW> | <specific observable miss> |
 Record the observable miss that the planner or earlier reviewer could reasonably have seen, with concrete evidence rather than a guessed root cause.
 
 Example (illustrative identifiers): `2026-11-28 | M0042 | PLAN | Reset test specified page one as its initial state, so missing reset behavior would pass | PR #42 review: test PaginationReset`.
- Whether to log depends on whose miss it was, not on when it was found: a first review that establishes a material planning omission logs a `PLAN` line, while ordinary implementation defects (normal review output), unforeseeable failures and hypothetical risks are not logged. The log is optional retrospective data: it is not milestone context, acceptance evidence or a gate, and nobody is required to read or analyze it. Do not backfill past milestones. In a read-only review, propose the line instead of writing it.
+
+Over-specification counts as a planning miss when it demonstrably cost effort or quality, for example a prescribed internal mechanism the implementer had to work around, or mandated checks that added cost without diagnostic value. Stylistic preference for a different design is not a miss.
+
+Whether to log depends on whose miss it was, not on when it was found: a first review that establishes a material planning omission logs a `PLAN` line, while ordinary implementation defects (normal review output), unforeseeable failures and hypothetical risks are not logged. The log is optional retrospective data: it is not milestone context, acceptance evidence or a gate, and nobody is required to read or analyze it. Do not backfill past milestones. In a read-only review, propose the line instead of writing it.
 
 ### Terminal execution outcomes
 

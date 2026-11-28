@@ -14,7 +14,7 @@ Plan the **largest coherent capability economical to implement and evaluate**. A
 
 Explicitly distinguish **reversible implementation uncertainty** (cheap to experiment, discard, and retry) from **consequential risks** (irreversible data, security, public/persisted compatibility, operational impact). Prefer enabling experimentation to preemptively shrinking reversible work. Split or stage only where independent outcomes, meaningful boundaries, unresolved material decisions, or expensive failure consequences justify it.
 
-Invest as much planning investigation and decision work as material consequences require. Optimize the total development outcome: prevent ambiguity, lost requirements and costly correction cycles while keeping execution and verification efficient. Apply *Methodological economy* in `meta/META-GUIDE.md`.
+Invest as much planning investigation and decision work as material consequences require. Optimize the total development outcome; a short plan is not a goal in itself. Prevent ambiguity, lost requirements and costly correction cycles while keeping execution and verification efficient. Apply *Methodological economy* in `meta/META-GUIDE.md`.
 
 ## Planning authority and repository inspection
 

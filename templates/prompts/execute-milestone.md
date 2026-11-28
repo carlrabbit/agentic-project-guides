@@ -36,7 +36,7 @@ Near completion, run focused automated tests and a few representative integratio
 
 **Do not perform release qualification by default.** Installed/package consumer smoke tests, full compatibility suites, real repository dogfood, or final distribution verification belong to release readiness unless explicitly in scope for this milestone for a justified reason. Existing current evidence may be reused when still applicable.
 
-Use a direct test command or small `eng/` script where sufficient. Sharding, dependency fingerprints, receipt caches, evidence-case registries and aggregate verifiers are optional when their benefit justifies the cost.
+Use a direct test command or small `eng/` script where sufficient. Validation infrastructure has its own build, maintenance and run costs, so add sharding, dependency fingerprints, receipt caches, evidence-case registries or aggregate verifiers only when a concrete benefit to this milestone justifies that cost, not merely to orchestrate checks.
 
 Exploratory/nondeterministic tests do not automatically enter the default suite.
 

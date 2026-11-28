@@ -10,7 +10,13 @@ Migration required: no project-contract or structural migration. Adopting reposi
 - Add short illustrative preflight, amendment and planner-feedback examples; preserve the distinction between historical and effective obligations and strengthen their visibility in the self-contained execution/review instructions.
 - Put the definition of readiness at the start of the planning prompt and retain the closing self-review. Preserve independent implementation handoffs and all 1.1.0 methodology; no new gates, requirements or evaluation infrastructure.
 
-Editorial changes are hypotheses about instruction effectiveness, not empirically demonstrated improvements. Tag `v1.1.1` after the patch is merged, following 1.1.0.
+### Clarified — planner feedback covers over-specification
+
+- A `PLAN` entry in the planner feedback log may also record material over-specification that demonstrably cost effort or quality, so the log does not only ever argue for more planning rules.
+
+Editorial changes are hypotheses about instruction effectiveness, not empirically demonstrated improvements.
+
+Release order: merge the 1.1.0 change first and tag `v1.1.0` on its merge commit, then merge this patch and tag `v1.1.1` on its merge commit.
 
 ---
 
