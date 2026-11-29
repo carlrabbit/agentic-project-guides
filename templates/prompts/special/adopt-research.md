@@ -8,6 +8,8 @@ Read `meta/RESEARCH-MODEL.md` from the pinned `.guide/system/` snapshot (or the 
 Do not copy planning conversations wholesale into `docs/research/`.
 Do not treat historical material as project authority merely because it influenced earlier decisions.
 
+Apply `meta/PLANNING-EXTENSION-MODEL.md`: discover registered planning extensions, resolve applicable instructions for this workflow, and preserve concrete requirements in any durable handoff and generated execution/correction prompt. No registration means no extension obligations.
+
 ## Goal
 
 Recover only planning knowledge whose future value justifies durable retention, while preserving the boundary:

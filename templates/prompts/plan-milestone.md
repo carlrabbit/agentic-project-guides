@@ -25,7 +25,9 @@ Inspect enough of the target repository to understand applicable project truth:
 - focused `docs/research/` only when relevant to material open questions;
 - review or sync metadata only if relevant to this assignment.
 
-Resolve applicable base/shared/local profiles and conflicts through concrete project authority. Do not invent a new central profile to express one SDK, runtime choice, or test strategy. Research is planning evidence, never active implementation authority. Promote durable, implementation-affecting conclusions to normal project truth.
+Apply `meta/PLANNING-EXTENSION-MODEL.md`: discover registered planning extensions, resolve applicable instructions for this workflow, and preserve concrete requirements in any durable handoff and generated execution/correction prompt. No registration means no extension obligations.
+
+Resolve applicable base/shared/local profiles, extensions and conflicts through concrete project authority. Do not invent a new central profile to express one SDK, runtime choice, or test strategy. Research is planning evidence, never active implementation authority. Promote durable, implementation-affecting conclusions to normal project truth.
 
 Planning owns target capability, meaningful architectural/semantic/compatibility decisions, invariants, scope, acceptance, exceptional validation/review, and authorization for any non-routine environment changes. For changes that may mutate non-disposable data or shared/external systems, explicitly distinguish permission to implement/test on disposable targets from permission to execute against the actual named target; declare authorized actions and required recovery/isolation precautions where relevant. Planning may intentionally delegate selection among **reversible internal architectures** when fixed product invariants, evaluation criteria, and rollback bounds make implementation trials cheaper than speculative upfront analysis. Do not make detailed file lists or patch steps a prerequisite for `ready`.
 
@@ -110,6 +112,7 @@ Critically review and revise your **initial draft** against the actual repositor
 - acceptance is observable and covers the actual requested capability;
 - validation is proportionate and release qualification is properly separated;
 - each milestone check can run at its stated locus with the tools, access and authority it needs, or is a well-defined focused check for the implementer to write; checked, documented and assumed capabilities are not conflated; remaining low-risk preflights have a first step and a fallback;
+- applicable extension instructions are resolved, durable, executable at the intended locus, and carried into generated prompts where early instructions are required;
 - an implementer can act independently using the ready milestone and project truth;
 - every material deliverable obligation has survived into the seeded ledger when applicable, without creating validation-host, receipt, test-mapping, or human-review ceremony.
 
