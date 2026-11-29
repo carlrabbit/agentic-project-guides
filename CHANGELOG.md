@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.0 (minor)
+
+Migration required: conditional for projects adopting extensions; otherwise only the usual pinned snapshot and metadata update. Existing milestones remain valid.
+
+Affected areas: planning composition, project setup, milestone planning and prompt generation, review/corrections, special workflows and guide adoption/update.
+
+- Add optional registered, locally pinned Markdown planning extensions for reusable tool/provider workflow obligations, distinct from profiles and agent skills.
+- Resolve extension requirements into durable implementation contracts and generated session-entry instructions, with executor feasibility and existing authorization boundaries.
+- Preserve accepted contracts across extension changes; no new runtime, registry, mandatory scaffolding, ledger or validation infrastructure.
+
+Required migration: update the snapshot and matching guide metadata when adopting 1.2.0. Conditional migration: review and register only explicitly selected extensions; reconcile concrete project policy and tool prerequisites. Deprecated concepts: none. Manual review: extension provenance, applicability, conflicts, feasibility and handoff completeness. See `migrations/guide-system-v1.1.1-to-v1.2.0.md`.
+
+---
+
 ## 1.1.1 (patch)
 
 Migration required: no project-contract or structural migration. Adopting repositories update the complete pinned `.guide/system/` snapshot and matching `.guide-profile.json` metadata together through the direct guide-update workflow. Existing milestones and ledgers remain valid.

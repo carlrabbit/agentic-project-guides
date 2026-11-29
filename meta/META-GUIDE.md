@@ -55,7 +55,9 @@ A product repository may also contain `docs/research/` and an optional `docs/RES
 
 ## Project-local planning extensions
 
-Planning must reconcile the base guide, applicable shared profiles, registered project-local profiles, optional project guidance, and concrete project authority for the affected scope.
+Registered reusable planning extensions under `.guide/extensions/<id>/EXTENSION.md` are an optional independent composition dimension for cross-cutting workflow obligations, including provider-supplied tool integrations. Apply [Planning Extension Model](PLANNING-EXTENSION-MODEL.md) for registration, applicability, conflict resolution and durable handoff. Ordinary implementers do not recompose extensions.
+
+Planning must reconcile the base guide, applicable shared profiles, registered project-local profiles, applicable registered planning extensions, optional project guidance, and concrete project authority for the affected scope.
 
 Project guidance expresses objectives and local methodology or review obligations. Profiles express reusable engineering shapes and their mandatory/conditional obligations and project-owned decisions. Concrete engineering/specification/architecture authority supplies implementation-facing contracts. Material conflicts require explicit planning resolution; profile order never determines authority.
 
