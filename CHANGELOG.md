@@ -7,8 +7,9 @@ Migration required: conditional for projects adopting extensions; otherwise only
 Affected areas: planning composition, project setup, milestone planning and prompt generation, review/corrections, special workflows and guide adoption/update.
 
 - Add optional registered, locally pinned Markdown planning extensions for reusable tool/provider workflow obligations, distinct from profiles and agent skills.
-- Resolve extension requirements into durable implementation contracts and generated session-entry instructions, with executor feasibility and existing authorization boundaries.
-- Preserve accepted contracts across extension changes; no new runtime, registry, mandatory scaffolding, ledger or validation infrastructure.
+- Resolve extension requirements into durable implementation contracts and generated session-entry instructions, with executor feasibility and existing authorization boundaries. Accommodate ordered completion and session-exit operations in the canonical execution prompt, including interrupted, blocked and correction sessions.
+- Preserve accepted contracts across extension changes, including deregistration; no new runtime, registry, mandatory scaffolding, ledger or validation infrastructure.
+- Explain the implementer's role in the iterative planning/implementation process at each new milestone handoff, while retaining explicit execution and escalation boundaries.
 - Clarify executor-oriented planning: distinguish environmental, implementation and verification feasibility, supply quality-critical design support for the configured executor, and anticipate concrete failure paths in the existing planner self-review. No new readiness gate, artifact or capability benchmark; instruction-effectiveness improvements remain hypotheses.
 
 Required migration: update the snapshot and matching guide metadata when adopting 1.2.0. Conditional migration: review and register only explicitly selected extensions; reconcile concrete project policy and tool prerequisites. Deprecated concepts: none. Manual review: extension provenance, applicability, conflicts, feasibility and handoff completeness. See `migrations/guide-system-v1.1.1-to-v1.2.0.md`.

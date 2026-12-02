@@ -27,7 +27,7 @@ Inspect enough of the target repository to understand applicable project truth:
 - focused `docs/research/` only when relevant to material open questions;
 - review or sync metadata only if relevant to this assignment.
 
-Apply `meta/PLANNING-EXTENSION-MODEL.md`: discover registered planning extensions, resolve applicable instructions for this workflow, and preserve concrete requirements in any durable handoff and generated execution/correction prompt. No registration means no extension obligations.
+Apply `meta/PLANNING-EXTENSION-MODEL.md`: discover registered planning extensions, resolve applicable instructions for this workflow, and preserve concrete requirements in any durable handoff and generated execution/correction prompt. Absent registration introduces no new extension obligations; previously accepted obligations remain effective until explicitly amended.
 
 Resolve applicable base/shared/local profiles, extensions and conflicts through concrete project authority. Do not invent a new central profile to express one SDK, runtime choice, or test strategy. Research is planning evidence, never active implementation authority. Promote durable, implementation-affecting conclusions to normal project truth.
 

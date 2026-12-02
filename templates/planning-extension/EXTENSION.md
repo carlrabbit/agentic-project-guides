@@ -10,7 +10,7 @@ Provenance: <project-authored or pinned provider source/revision and local modif
 
 ## Workflow instructions
 
-<Include only relevant semantic workflow points from meta/PLANNING-EXTENSION-MODEL.md. State concrete planner responsibilities, necessary ordering, handoff requirements, and review expectations.>
+<Include only relevant semantic workflow points from meta/PLANNING-EXTENSION-MODEL.md. State concrete planner responsibilities, necessary ordering, handoff requirements, and review expectations. Distinguish session-entry, post-change completion and session-exit operations, including applicable resume/correction and blocked/paused-session behavior.>
 
 ## Prerequisites and failure handling
 

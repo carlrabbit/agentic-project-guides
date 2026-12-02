@@ -44,6 +44,10 @@
 
 <Only add specific release-stage or formal human gates at this milestone if explicitly justified by product behavior, project authority, or consequence risk. Expensive resumability is optional.>
 
+## Operational instructions (if material)
+
+<Specify or reference accepted session-entry operations, ordered post-change operations and session-exit operations, including applicable resume/correction behavior, parameters, ordering relative to validation and reporting, and failure handling. Include only operations that apply; routine execution operations need not have independent acceptance IDs. Omit this section when none apply.>
+
 ## Documentation and other obligations (if material)
 
 <Direct project-truth updates, optional sync hints, necessary migration/review authorization. Omit this section if empty.>

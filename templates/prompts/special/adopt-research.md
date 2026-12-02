@@ -8,7 +8,7 @@ Read `meta/RESEARCH-MODEL.md` from the pinned `.guide/system/` snapshot (or the 
 Do not copy planning conversations wholesale into `docs/research/`.
 Do not treat historical material as project authority merely because it influenced earlier decisions.
 
-Apply `meta/PLANNING-EXTENSION-MODEL.md`: discover registered planning extensions, resolve applicable instructions for this workflow, and preserve concrete requirements in any durable handoff and generated execution/correction prompt. No registration means no extension obligations.
+Apply `meta/PLANNING-EXTENSION-MODEL.md`: discover registered planning extensions, resolve applicable instructions for this workflow, and preserve concrete requirements in any durable handoff and generated execution/correction prompt. Absent registration introduces no new extension obligations; previously accepted obligations remain effective until explicitly amended.
 
 ## Goal
 

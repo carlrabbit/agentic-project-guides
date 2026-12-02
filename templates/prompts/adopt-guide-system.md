@@ -138,7 +138,7 @@ If the project owns a distinct reusable engineering shape not covered by shared 
 
 Reconcile applicable central/local profile obligations and project guidance into operative authority or implementation-ready milestones. Do not require implementation to read planning-only guidance.
 
-Apply `meta/PLANNING-EXTENSION-MODEL.md`: discover registered planning extensions, resolve applicable instructions for this workflow, and preserve concrete requirements in any durable handoff and generated execution/correction prompt. No registration means no extension obligations. Preserve existing registered definitions; only activate new extensions by explicit project decision.
+Apply `meta/PLANNING-EXTENSION-MODEL.md`: discover registered planning extensions, resolve applicable instructions for this workflow, and preserve concrete requirements in any durable handoff and generated execution/correction prompt. Absent registration introduces no new extension obligations; previously accepted obligations remain effective until explicitly amended. Preserve existing registered definitions; only activate new extensions by explicit project decision.
 
 ## AGENTS.md entrypoint reconciliation
 
