@@ -19,9 +19,13 @@ Product repositories may retain selective non-authoritative planning research.
 Milestones separate rigorous planning from economical agent-scale implementation: planning investigates material change impacts and resolves intended outcomes, permitted consequences, protected invariants, and affected interactions before the handoff. Reversible implementation experimentation remains allowed; a small planner-seeded obligation ledger prevents dropped requirements.
 Planning may consume durable research and promote conclusions into project authority.
 Implementation agents read product repository authority and ready milestones, not planning context.
-Planning verifies credible implementation and focused-verification feasibility for the intended executor and available environment before a substantive milestone becomes ready; milestone assurance remains risk-proportionate, and distribution qualification belongs to release readiness by default.
+Planning enables the configured executor to deliver and verify the intended outcome independently; it supplies the material reasoning, designs and verification methods that the executor cannot reasonably be expected to derive. Milestone assurance remains risk-proportionate; distribution qualification belongs to release readiness by default.
 Planning and documentation-sync agents use this guide system through the product repository's pinned `.guide/system/` snapshot. The upstream guide repository uses its root directly for its own maintenance.
 ```
+
+## Executor-oriented planning
+
+Start with the configured implementation model and its actual execution environment. Ask throughout planning: *What can this executor reasonably accomplish independently, and what must planning provide to enable it to succeed?* Transfer the necessary decisions, design constraints, examples, reviewed technical seeds and discriminating verification methods into the existing contract. Calibrate planning depth to task novelty, difficulty, expected quality, executor capability and the cost of mistakes, rather than milestone size alone. Leave equivalent local mechanics and credible bounded experiments to implementation. See [Executor feasibility and pre-ready assessment](MILESTONE-EXECUTION-MODEL.md#executor-feasibility-and-pre-ready-assessment).
 
 ## Methodological economy
 
