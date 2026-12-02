@@ -1,8 +1,8 @@
-# 0035 — Compose Registered Planning Extensions
+# ADR-0035 — Compose Registered Planning Extensions
 
 ## Status
 
-Proposed for 1.2.0.
+Accepted for 1.2.0 before its Git version tag.
 
 ## Context
 
@@ -10,7 +10,7 @@ Tool providers can distribute agent skills, but a skill does not require the pla
 
 ## Decision
 
-Add optional, explicitly registered and locally pinned Markdown planning extensions under `.guide/extensions/<id>/EXTENSION.md`, with ID/version entries in `.guide-profile.json`. Their semantic workflow instructions compose additively with existing planning authority, without overriding methodology or expanding authorization. Providers may distribute definitions; projects own activation, review and resolved policy. The planner transfers concrete obligations to durable implementation authority and includes required early instructions in generated prompts. Ordinary implementers remain independent of planning metadata. Accepted contracts do not change automatically with an extension update.
+Add optional, explicitly registered and locally pinned Markdown planning extensions under `.guide/extensions/<id>/EXTENSION.md`, with ID/version entries in `.guide-profile.json`. Their semantic workflow instructions compose additively with existing planning authority, without overriding methodology or expanding authorization. Providers may distribute definitions; projects own activation, review and resolved policy. The planner transfers concrete obligations to durable implementation authority and includes required early instructions in generated prompts. Ordinary implementers remain independent of planning metadata. Accepted contracts do not change automatically with an extension update or deregistration. Distinguish session-entry, ordered product-completion and session-exit operations, carrying their applicable instructions into implementation and correction handoffs.
 
 ## Consequences
 

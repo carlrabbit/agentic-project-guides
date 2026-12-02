@@ -6,6 +6,8 @@ Migration required: conditional for projects adopting extensions; otherwise only
 
 Affected areas: planning composition, project setup, milestone planning and prompt generation, review/corrections, special workflows and guide adoption/update.
 
+Affected product repositories: all adopters receive the planning and execution prompt clarifications; the extension mechanism affects only projects that explicitly register an extension.
+
 - Add optional registered, locally pinned Markdown planning extensions for reusable tool/provider workflow obligations, distinct from profiles and agent skills.
 - Resolve extension requirements into durable implementation contracts and generated session-entry instructions, with executor feasibility and existing authorization boundaries. Accommodate ordered completion and session-exit operations in the canonical execution prompt, including interrupted, blocked and correction sessions.
 - Preserve accepted contracts across extension changes, including deregistration; no new runtime, registry, mandatory scaffolding, ledger or validation infrastructure.
