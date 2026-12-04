@@ -38,6 +38,10 @@ The Implementer starts with fresh context each milestone. Each handoff should th
 
 The roles need not use the same balance of contextual knowledge and explicit instructions. A more constrained baseline executor may benefit from specific instructions, technical seeds and concrete examples. Reducing Planner rules does not entail removing Implementer safeguards or operational contracts.
 
+### Project knowledge organization
+
+The working direction is consolidated, subject-oriented project knowledge under `knowledge/`, introduced through a coherent project description with contextual links. Subjects can overlap, include cross-cutting matters and elaborate into more detail where useful. Consolidation integrates new understanding while retaining material rationale, authority distinctions and uncertainty. The preferred planning handoff includes updated target-state project knowledge alongside a milestone describing the transition. Parallel work can use existing planning PRs for visibility and an experimental per-document conflict marker to prompt semantic reconciliation. A clean merge is not proof of coherence. See [Project knowledge](PROJECT-KNOWLEDGE.md) for the consolidated proposal and remaining questions.
+
 ## 3. Experimental proposal — planning
 
 Test an alternative to the predominantly normative presentation of V1: a compact body of contextual methodological knowledge, few behavioral rules, and concrete examples available on demand. Convey the purpose and relationships underlying the methodology rather than translating each failure into another obligation. Do not recreate the rulebook indirectly through a mandatory taxonomy of situations, conditional reading rules or a new checklist.
@@ -76,7 +80,7 @@ The direct experimental focus is planning methodology and its representation, wi
 
 | Area | Question for subsequent design work |
 | --- | --- |
-| Project knowledge and documentation | Do existing guidance, planning state, ADRs and architecture descriptions make current consolidated knowledge accessible without losing the underlying decisions? |
+| Project knowledge and documentation | [Subject-oriented knowledge proposal](PROJECT-KNOWLEDGE.md) drafted; lifecycle and concurrent reconciliation details remain experimental. |
 | Feedback and retrospectives | How can experience refine understanding without accumulating rules or overreacting to individual model failures? |
 | Validation and human review | Does the current risk-proportionate approach adequately distinguish automated agent effort, consequences of failure and human attention? |
 | Milestone decomposition | Are boundaries chosen around coherent autonomous work, learning and decisions rather than human-scale effort estimates? |
@@ -86,9 +90,9 @@ The direct experimental focus is planning methodology and its representation, wi
 
 ## 6. Open design questions
 
-- What is the smallest useful core methodological context, and how should it be structured and maintained without becoming implicit instructions?
+- Refine the [draft core methodology](CORE-METHODOLOGY.md) where practical work reveals substantive gaps; the [V1 review](V1-METHODOLOGY-REVIEW.md) records its basis and retained distinctions.
 - How should examples be represented and discovered without imposing another retrieval procedure?
-- How should project knowledge be consolidated across planning sessions? Which existing artifacts serve this purpose and where are the gaps?
+- Refine the [project knowledge proposal](PROJECT-KNOWLEDGE.md), particularly implementation discoveries, concurrent dependent changes, non-Git handoffs and migration; no need to reopen the subject-oriented direction absent a concrete issue.
 - How can synthesis and review become meaningful reasoning activities without a superficial checklist or unnecessary formalization?
 - What minimum context and explicit contracts does each role need, considering model and environment differences?
 - Which V1 interfaces and artifacts are necessary for the initial experiment, and which are candidates for later reconsideration?
@@ -96,8 +100,8 @@ The direct experimental focus is planning methodology and its representation, wi
 - How should we conduct and interpret practical experiments, select cases, and preserve feedback without introducing premature measurement machinery?
 - Which other guide components actually warrant change after considering their present rationale and behavior?
 
-These questions can be discussed independently or iteratively. Do not treat them as a prerequisite checklist for continuing the design. This note preserves the current direction; it does not resolve them, prescribe a repository architecture, or authorize adoption.
+These questions can be discussed independently or iteratively. Do not treat them as a prerequisite checklist for continuing the design. This note preserves the current direction; it does not resolve all of them, prescribe a final repository architecture, or authorize adoption.
 
 ## 7. Next design work
 
-Develop the condensed methodological context and the experimental planning approach while examining the open questions. Revisit this document when discussions change or refine the direction. Keep V1 maintenance separate; consider compatibility and change impact before making normative V2 changes. No release, migration, or claim of improved reliability is implied by this draft.
+The core methodological context and project knowledge direction are drafted. Next, develop the concrete realization of the five-phase planning process, including how synthesis and review encompass the proposed target knowledge and milestone transition, while avoiding mandatory intermediate artifacts or human approval gates. Revisit unresolved operational questions as they become relevant. Revisit this document when discussions change or refine the direction. Keep V1 maintenance separate; consider compatibility and change impact before making normative V2 changes. No release, migration, or claim of improved reliability is implied by this draft.
