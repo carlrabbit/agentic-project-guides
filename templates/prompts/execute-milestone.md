@@ -5,8 +5,8 @@ Implement the entire ready milestone at `{primary-milestone-path}`. The mileston
 ## Start and reconcile
 
 - Use the exact accepted Git baseline and authorized branch relationship in the handoff. If the branch moved or a squash/rebase changed ancestry, inspect materially relevant milestone, ledger, authority and source/test differences; reconcile the actual starting state and record changed assumptions. Do not silently substitute a different product contract or discard unrelated work. For a ZIP, reconcile overlapping changes against the intended base when available and verify the applied overlay and move/deletion instructions. A PR link alone is not implementation authorization.
-- Perform any concrete session-entry operations supplied in the handoff at the earliest feasible point, including on resume/correction when applicable.
-- Read the milestone, its planner-seeded ledger for substantive work, referenced project authority, relevant `AGENTS.md`, code/tests and engineering commands. Confirm required preflights. The ledger records progress, not technical policy. If missing or incomplete, recover it from the milestone and existing evidence. Ordinary implementation does not require the guide, research archives or planning conversation.
+- Perform applicable session-entry operations from the handoff or durable milestone authority at the earliest feasible point, following their parameters, ordering and failure handling, including on resume/correction.
+- Read the milestone, its planner-seeded ledger for substantive work, referenced project authority, relevant `AGENTS.md`, code/tests and engineering commands. Confirm required preflights. The ledger records progress, not technical policy. Confirm its effective IDs cover every material milestone outcome; if missing or incomplete, recover it from the milestone and existing evidence without changing the intended outcomes. Ordinary implementation does not require the guide, research archives or planning conversation.
 
 ## Deliver the whole capability
 
@@ -26,11 +26,11 @@ When implementation obligations are delivered, reconcile the entire acceptance i
 
 For corrections, preserve useful existing work and evidence, honor current effective product requirements and amendments, reopen inaccurate ledger entries and perform focused regression verification. A product-scope change requires explicit reconciliation; a technical improvement does not require an amendment merely because planning proposed something else.
 
-Session-exit operations apply when a session really ends or pauses, even if incomplete. Follow their actual order and recovery policy. They do not trigger product-completion operations or justify ending implementation. If an explicit human decision is required, stop at that gate.
+Session-exit operations apply when a session really ends or pauses, even if incomplete. Follow their actual order, failure and recovery policy; record material results or failures in the existing completion record and apply the failure policy before reporting the outcome. They do not trigger product-completion operations or justify ending implementation. If an explicit human decision is required, stop at that gate.
 
 ## Report the actual outcome
 
-- `Milestone status: COMPLETE` — all effective obligations delivered and milestone verification credible.
+- `Milestone status: COMPLETE` — all effective obligations delivered, required review and completion operations satisfied, and milestone verification credible.
 - `Milestone status: AWAITING HUMAN REVIEW` — only an explicitly required human decision remains.
 - `Milestone status: BLOCKED` — further meaningful authorized progress genuinely requires external intervention or a product decision; identify exactly what is needed.
 If a session actually ends before a milestone disposition is reached, report the incomplete state, actual reason, remaining work and next useful step in plain language. Preserve progress for resumption. Do not invent a blocker or request approval to continue ordinary work.

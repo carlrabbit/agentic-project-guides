@@ -33,7 +33,7 @@ State the current and target versions, target Git tag, and source commit in the 
 
 Do not assume a hard-coded latest version.
 
-Read the applicable migration chain for version-to-version semantics, then implement the **effective target-version requirements**. Do not reenact superseded intermediate process machinery merely to remove it. The 1.0 target deliberately restores **lightweight planner-seeded material-obligation ledgers** while discarding obsolete evidence-case/proof registries. Preserve intermediate transformations needed to protect project data, historical evidence, compatibility, or active authority.
+Read the applicable migration chain for version-to-version semantics, then implement the **effective target-version requirements**. Do not reenact superseded intermediate process machinery merely to remove it. For example, the 1.0 transition restored **lightweight planner-seeded material-obligation ledgers** while discarding obsolete evidence-case/proof registries; apply their effective target-version semantics rather than recreating historical forms. Preserve intermediate transformations needed to protect project data, historical evidence, compatibility, or active authority.
 
 ## Repository inspection
 
