@@ -42,14 +42,14 @@ For a **substantive code or system change**, planning must investigate the mater
 - **Affected interactions:** neighboring behavior, similar-but-ineligible inputs, related operating modes (such as preview/check versus mutation), and integration surfaces that could disagree or regress.
 - **Plausible material failures:** incorrect interpretations or defects that ordinary successful examples or a passing build could miss; identify which deserve discriminating checks.
 
-This is an **investigation and decision obligation**. Inspect relevant code, tests, specifications, documentation and evidence as deeply as needed. Resolve consequential ambiguities in the ready contract. Record material conclusions in existing milestone sections or project authority; the ledger inventories deliverable outcomes, not individual invariants. Choose verification under the Validation Model. The implementation agent remains free to choose mechanisms and reversible approaches within the resolved boundaries. Not all changes require semantic equivalence or compilable intermediate artifacts: the explicitly authorized contract determines what is protected.
+This is an **investigation and decision obligation**. Inspect relevant code, tests, specifications, documentation and evidence as deeply as needed. Resolve consequential ambiguities in the ready contract. Record material conclusions in existing milestone sections or project authority; the ledger inventories deliverable outcomes, not individual invariants. Choose verification under the Validation Model. The implementation agent remains free to improve or replace proposed technical mechanisms while preserving actual requirements and constraints. Not all changes require semantic equivalence or compilable intermediate artifacts: the explicitly authorized contract determines what is protected.
 
 ## Executor feasibility and pre-ready assessment
 
 For every **substantive milestone**, apply [executor-oriented planning](META-GUIDE.md#executor-oriented-planning) to the configured baseline model and actual execution environment. Assess three distinct aspects before `ready`:
 
 - **Environmental feasibility:** the executor has the tools, access, authority and resources to perform the work.
-- **Implementation feasibility:** the executor can realize the specified solution at the intended quality without having to reconstruct planning reasoning or make unresolved quality-critical decisions. Supply the design, constraints, examples or reviewed seeds needed to bridge material gaps.
+- **Implementation feasibility:** the executor can realize the intended outcome at the required quality using the condensed planning context and its own reasoning. Supply the rationale, design recommendations, constraints, examples or reviewed seeds needed to bridge material knowledge gaps.
 - **Verification feasibility:** the executor can obtain the required evidence and distinguish acceptable from materially incorrect results using the specified checks, criteria or reference artifacts. Where required judgment exceeds its capabilities, provide a credible authorized review route.
 
 Use relevant evidence from project authority, prior comparable work, tool capabilities and safe probes where useful; distinguish assumptions from established facts. Neither access to software nor a model name establishes task-specific competence. No general model benchmark or separate capability inventory is required.
@@ -60,7 +60,7 @@ Use relevant evidence from project authority, prior comparable work, tool capabi
 - **Resolve missing prerequisites before `ready`:** find an authorized provisioning step or an available alternative executor or locus, or keep the milestone in `draft`. Only a routine, low-risk uncertainty may become an initial executor preflight, and it needs a stated fallback. Missing access never justifies moving required milestone checks to release or replacing a required real boundary with a mock.
 - **Review your own draft before `ready`** from two perspectives: (1) *target state* — mentally hand the contract to the configured executor, without the planning conversation. Identify where it could reasonably misunderstand the outcome, choose an inferior design, fail to realize the expected quality or accept a defective result. Resolve material weaknesses in the contract rather than merely confirming that its sections exist. (2) *conformance* — check project authority, existing contracts and conventions, ownership, existing evidence, obligation coverage and the quality of any seeds. Fix what you find. This is the planner's existing self-review, not a separate reviewer or gate.
 
-Record the conclusions and remaining preflights in the existing milestone sections. Leave implementation mechanics to the executor.
+Record the conclusions and remaining preflights in the existing milestone sections. Leave technical realization and evidence-based adaptation to the executor.
 
 Example: the designated Windows executor's SDK and local build route are established by current project authority. An isolated test database is documented and authorized; only its routine availability at execution time is uncertain. Specify a connection preflight and an already-authorized equivalent disposable fallback (or report a blocker if it fails). In contrast, an unverified ability to access the only required real integration target leaves the milestone in `draft`.
 
@@ -69,7 +69,7 @@ Example: the designated Windows executor's SDK and local build route are establi
 Use [the milestone template](../templates/milestones/milestone-template.md). A ready milestone ordinarily needs:
 
 1. **Goal and target capability:** observable end state.
-2. **Architecture and invariants:** project-level decisions, intended behavioral changes, permitted consequences, affected interactions, and protected contracts established by change-impact analysis.
+2. **Architecture and invariants:** project knowledge, design rationale, recommended approaches and assumptions, intended behavioral changes, permitted consequences, affected interactions, and protected contracts established by change-impact analysis.
 3. **Scope and exclusions:** meaningful limits; not an exhaustive file allowlist.
 4. **Acceptance:** independently deliverable, verifiable outcomes; not a test-case inventory or artificially compressed summary.
 5. **Validation and execution feasibility:** discriminating checks for plausible consequential defects and boundary violations, with the executor capabilities, prerequisites and loci needed to run them; explicitly identify any exceptional milestone-stage qualification.

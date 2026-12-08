@@ -107,7 +107,7 @@ Provide the primary milestone path, affected authority documents, actual Git bra
 ## Planner-owned readiness review
 
 Critically review and revise your **initial draft** against the actual repository and intended executor before handing it over as ready. Imagine the configured baseline executor receiving only the milestone and referenced project truth: where could it misunderstand the target, choose a poor design, produce insufficient quality or incorrectly conclude that it is done? Revise the contract to address material failure paths. Then review conformance with project authority as described in `meta/MILESTONE-EXECUTION-MODEL.md`. This is your own review, not a separate artifact or approval. Use the following as review lenses, not a substitute for that reasoning:
-- material architectural, semantic, compatibility, security, scope and quality-critical technical/verification choices are decided or bounded by a credible evaluation; applicable rules, ownership, existing evidence and any seeds are sound; nothing material is merely forwarded as context;
+- product intent, actual requirements, semantic, compatibility, security and scope constraints are clear; material architectural and technical/verification recommendations have sound rationale, assumptions, evidence and useful evaluation criteria; the executor has enough context to reason independently;
 - affected behavior/contracts have been investigated, with intended changes, tolerated secondary consequences, protected invariants, and interactions made unambiguous where material;
 - plausible consequential failures that a happy path or build might miss have been considered when selecting discriminating checks;
 - the outcome is coherent and appropriately ambitious for agent execution;
@@ -120,4 +120,4 @@ Critically review and revise your **initial draft** against the actual repositor
 
 Resolve material weaknesses before declaring readiness; provide the missing planning work or resolve the prerequisite rather than transferring it to implementation.
 
-Do not confuse implementation uncertainty with missing project policy. Return genuinely material unresolved decisions to planning.
+Do not confuse implementation uncertainty with missing product intent. Clarify genuine unresolved product requirements with the owner; support independent technical reasoning rather than demanding approval for ordinary adaptation.

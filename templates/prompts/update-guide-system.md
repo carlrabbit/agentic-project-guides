@@ -149,9 +149,9 @@ When migration validation is demonstrably expensive or constrained, consider ind
 
 For a substantive migration milestone, planning must seed `.execution/<milestone-id>.md` with every independently deliverable material obligation before `ready`. The implementer preserves IDs and reconciles outcomes. Direct lightweight guide updates need no milestone or ledger. Do not introduce evidence-case registries, validation-gate maps, or proof receipts by default.
 
-## Planning/implementation separation
+## Planning/implementation responsibilities
 
-There is no direct synchronization between the planning AI and the implementation AI.
+The planner supplies the condensed context needed for independent delivery, not a script to obey. For every implementation milestone, include the short implementation responsibility section from `templates/milestones/milestone-template.md` and distinguish actual requirements from technical recommendations and assumptions. The implementer owns technical adaptation and delivery; review evaluates material deviations against intent and evidence. No live planner session is required.
 
 For a substantial migration, create an implementation-ready package. The later implementation agent must be able to:
 

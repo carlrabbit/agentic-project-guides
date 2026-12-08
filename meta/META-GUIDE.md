@@ -98,7 +98,7 @@ Research remains non-authoritative. If a conclusion constrains implementation, v
 
 Planning should load relevant research selectively rather than reading the complete research corpus by default.
 
-Ordinary implementation agents should not require research to reconstruct planning decisions. An implementation or diagnostic milestone may explicitly inspect or produce research when investigation itself is part of the assigned work, but any material new decision still returns to planning.
+Ordinary implementation agents should not require research to reconstruct planning decisions. An implementation or diagnostic milestone may explicitly inspect or produce research when investigation itself is part of the assigned work, and may make evidence-based technical decisions. Clarify a change to actual product intent or constraints with the owner when needed.
 
 ### Historical research adoption
 
