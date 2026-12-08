@@ -10,9 +10,9 @@ The owner's clarified intent: planning should supply appropriate context and do 
 
 ## Decision
 
-Both agents reason. Planning investigates and condenses intent, knowledge, rationale, alternatives, constraints, recommendations, assumptions and meaningful verification for the intended executor. Implementation owns delivery and may improve recommended technical approaches, including architecture and verification, with evidence. Actual product requirements, safety and execution permissions remain real constraints. Review evaluates results and consequential deviations on their merits.
+Both agents reason. Planning investigates and condenses intent, knowledge, rationale, alternatives, constraints, recommendations, assumptions and meaningful verification for the intended executor. Implementation owns delivery and chooses technical approaches, including architecture and verification, informed by the planning context and live evidence. Actual product requirements, safety and execution permissions remain real constraints. Review evaluates results and consequential deviations on their merits.
 
-Embed concise role context in each new milestone, keep the canonical execution prompt economical, use the existing ledger to drive and resume whole-capability delivery, and distinguish actual interruption from a blocker. Operational session cleanup supports rather than defines product completion. Escalate through the owner only for a specific need that cannot reasonably be resolved during implementation; continue independent work.
+Embed concise role context in each new milestone, keep the canonical execution prompt economical, use the existing ledger to drive and resume whole-capability delivery, and distinguish actual interruption from a blocker without creating a new formal status. Operational session cleanup supports rather than defines product completion. Escalate through the owner only for a specific need that cannot reasonably be resolved during implementation; continue independent work.
 
 ## Consequences
 

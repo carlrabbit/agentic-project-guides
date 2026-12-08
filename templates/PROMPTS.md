@@ -18,7 +18,7 @@ The ready milestone and referenced project truth are the durable handoff. For su
 
 Follow `meta/HANDOFF-TRANSPORT-MODEL.md`: an authorized Git handoff identifies the exact accepted planning-baseline commit, milestone path, and implementation-branch relationship; a ZIP identifies its intended base when known and application instructions. Neither implies a mandatory PR.
 
-Milestone lifecycle: `draft/planning -> ready -> implementing -> done`. Execution outcomes: `COMPLETE`, `AWAITING HUMAN REVIEW`, `BLOCKED`, `INTERRUPTED` (an actual session interruption, not permission to stop). Review is a milestone-owned gate only when explicitly required. Implementers must not claim completion from green tests alone without evaluating the milestone contract, nor prolong work by inventing irrelevant validation infrastructure.
+Milestone lifecycle: `draft/planning -> ready -> implementing -> done`. Milestone dispositions: `COMPLETE`, `AWAITING HUMAN REVIEW`, `BLOCKED`. If a session actually ends before one applies, report the reason, unfinished work and next step in plain language; no additional status or approval gate. Review is a milestone-owned gate only when explicitly required. Implementers must not claim completion from green tests alone without evaluating the milestone contract, nor prolong work by inventing irrelevant validation infrastructure.
 
 ## Local guide authority
 
