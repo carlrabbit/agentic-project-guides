@@ -14,7 +14,7 @@ Determine whether the intended **whole coherent capability** is delivered within
 
 For a substantive milestone, compare the ledger's effective obligation IDs with the current milestone, account for superseded entries through their replacements, and inspect whether **each material deliverable is actually present**. A `done` status without the deliverable is not completion; a missing or compressed obligation is a real handoff defect. This is completeness accounting, not a requirement for one test or proof artifact per row.
 
-Evaluate consequential deviations from planning recommendations on their merits: intended behavior, actual constraints, rationale, evidence and cost. A better internal design or equivalent verification route is not a defect merely because it differs from planning. Record useful discoveries in normal project truth. Review at agent scale. Do not penalize a broad but coherent change merely because it contains many edits or would be large for a human team.
+Evaluate consequential technical choices on their merits: intended behavior, actual constraints, rationale, evidence and cost, whether or not they follow a planning recommendation. A better internal design or equivalent verification route is not a defect merely because it differs from planning. Record useful discoveries in normal project truth. Review at agent scale. Do not penalize a broad but coherent change merely because it contains many edits or would be large for a human team.
 
 ## Findings
 

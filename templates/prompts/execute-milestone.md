@@ -33,6 +33,6 @@ Session-exit operations apply when a session really ends or pauses, even if inco
 - `Milestone status: COMPLETE` — all effective obligations delivered and milestone verification credible.
 - `Milestone status: AWAITING HUMAN REVIEW` — only an explicitly required human decision remains.
 - `Milestone status: BLOCKED` — further meaningful authorized progress genuinely requires external intervention or a product decision; identify exactly what is needed.
-- `Milestone status: INTERRUPTED` — a real session/resource/operator interruption occurred while useful implementation remains; record the reason, progress and next steps. This is not permission to abandon work.
+If a session actually ends before a milestone disposition is reached, report the incomplete state, actual reason, remaining work and next useful step in plain language. Preserve progress for resumption. Do not invent a blocker or request approval to continue ordinary work.
 
 State the result, material technical changes/deviations, actual validation and limitations, documentation and any specific outstanding work or required help. Never represent a checkpoint or compilation alone as completion.
