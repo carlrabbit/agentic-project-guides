@@ -274,7 +274,7 @@ Ordinary implementation agents should not use `docs/research/` as project author
 
 Planning must promote every implementation-affecting conclusion required for execution into the ready milestone or referenced project authority.
 
-An implementation or diagnostic milestone may explicitly require inspecting or producing research/evidence when investigation itself is part of the assigned work. Even then, research findings do not silently amend project authority; any material new decision returns to planning.
+An implementation or diagnostic milestone may explicitly require inspecting or producing research/evidence when investigation itself is part of the assigned work. Even then, distinguish newly discovered technical knowledge and justified implementation decisions from a change to actual product requirements. Record consequential findings in normal project truth; clarify genuine changes of product intent with the owner when necessary.
 
 This preserves the boundary:
 
