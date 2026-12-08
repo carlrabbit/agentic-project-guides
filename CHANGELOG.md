@@ -2,7 +2,7 @@
 
 ## 1.3.0 (minor)
 
-Unreleased proposal. Reorient V1 around planner preparation and autonomous implementation. Existing accepted product contracts remain valid; no mandatory product migration or new infrastructure.
+Reorient V1 around planner preparation and autonomous implementation. Existing accepted product contracts remain valid; no mandatory product migration or new infrastructure.
 
 Migration required: conditional for affected active local instructions and handoffs; ordinary snapshot and metadata update for adoption. Affected areas: planning, implementation, review, verification, handoff and session operations. Affected repositories: all adopters of this workflow. Deprecated concepts: none; exclusive planner control of technical choices is corrected. Manual review: distinguish actual constraints from recommendations, reconcile local role instructions and ensure resumable progress transfer.
 

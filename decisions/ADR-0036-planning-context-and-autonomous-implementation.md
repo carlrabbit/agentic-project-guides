@@ -1,6 +1,6 @@
 # ADR-0036 — Planning context and autonomous implementation
 
-Status: proposed
+Status: accepted for 1.3.0.
 
 ## Context
 
